@@ -5,9 +5,9 @@
 
 Application web qui produit, sans écrire une ligne de HTML, des blocs pédagogiques soignés, accessibles et prêts à coller dans un cours Moodle : calendrier des séances, modalités d’évaluation, grille d’évaluation, foire aux questions, glossaire, et plus encore.
 
-L’application tient dans un seul fichier HTML. Elle ne nécessite ni installation, ni serveur, ni compte.
+L’application ne nécessite ni installation, ni serveur, ni compte.
 
-![Accueil de l’application](docs/apercu-accueil.png)
+
 
 ---
 
